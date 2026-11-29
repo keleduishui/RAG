@@ -1,0 +1,13 @@
+langchain
+langchain-openai
+langchain-experimental
+pymilvus==2.5.12
+gradio
+loguru
+pillow
+PyMuPDF
+sentence_transformers
+frontend
+langchain-text-splitters
+dashscope
+ragas
